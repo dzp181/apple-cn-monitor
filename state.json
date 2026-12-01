@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-11-24 19:30 北京时间",
+  "last_run": "2026-12-01 12:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -200,7 +200,7 @@
     },
     "accessories/FYJJ3CH/A": {
       "category": "accessories",
-      "gone": false,
+      "gone": true,
       "part": "FYJJ3CH/A",
       "price": 1391900,
       "target_tag": "",
@@ -209,7 +209,7 @@
     },
     "accessories/FYJK3CH/A": {
       "category": "accessories",
-      "gone": false,
+      "gone": true,
       "part": "FYJK3CH/A",
       "price": 1136900,
       "target_tag": "",
@@ -296,6 +296,33 @@
       "target_tag": "",
       "title": "翻新 11 英寸 iPad Air (M3) 无线局域网机型 256GB - 紫色",
       "url": "https://www.apple.com.cn/shop/product/fca64ch/a"
+    },
+    "ipad/FCA74CH/A": {
+      "category": "ipad",
+      "gone": false,
+      "part": "FCA74CH/A",
+      "price": 649900,
+      "target_tag": "",
+      "title": "翻新 11 英寸 iPad Air (M3) 无线局域网机型 512GB - 深空灰色",
+      "url": "https://www.apple.com.cn/shop/product/fca74ch/a"
+    },
+    "ipad/FCA94CH/A": {
+      "category": "ipad",
+      "gone": false,
+      "part": "FCA94CH/A",
+      "price": 649900,
+      "target_tag": "",
+      "title": "翻新 11 英寸 iPad Air (M3) 无线局域网机型 512GB - 蓝色",
+      "url": "https://www.apple.com.cn/shop/product/fca94ch/a"
+    },
+    "ipad/FCAE4CH/A": {
+      "category": "ipad",
+      "gone": false,
+      "part": "FCAE4CH/A",
+      "price": 649900,
+      "target_tag": "",
+      "title": "翻新 11 英寸 iPad Air (M3) 无线局域网机型 512GB - 紫色",
+      "url": "https://www.apple.com.cn/shop/product/fcae4ch/a"
     },
     "ipad/FCGD4CH/A": {
       "category": "ipad",
@@ -938,7 +965,7 @@
     },
     "ipad/FNXK3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNXK3CH/A",
       "price": 1146900,
       "target_tag": "",
@@ -1091,7 +1118,7 @@
     },
     "ipad/FNYV3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNYV3CH/A",
       "price": 1256900,
       "target_tag": "",
@@ -1253,7 +1280,7 @@
     },
     "ipad/FUWC3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUWC3CH/A",
       "price": 389900,
       "target_tag": "",
@@ -1262,7 +1289,7 @@
     },
     "ipad/FUWD3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUWD3CH/A",
       "price": 389900,
       "target_tag": "",
@@ -3026,7 +3053,7 @@
     },
     "mac/FYJJ3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FYJJ3CH/A",
       "price": 1391900,
       "target_tag": "",
@@ -3035,7 +3062,7 @@
     },
     "mac/FYJK3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FYJK3CH/A",
       "price": 1136900,
       "target_tag": "",
@@ -3107,7 +3134,7 @@
     },
     "mac/G1CE9CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CE9CH/A",
       "price": 4659900,
       "target_tag": "",
@@ -3377,7 +3404,7 @@
     },
     "mac/G1JX4CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JX4CH/A",
       "price": 1439900,
       "target_tag": "",
@@ -3548,7 +3575,7 @@
     },
     "mac/G1KK2CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1KK2CH/A",
       "price": 1549900,
       "target_tag": "",
@@ -3602,7 +3629,7 @@
     },
     "mac/G1KN2CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1KN2CH/A",
       "price": 1549900,
       "target_tag": "",
@@ -3629,7 +3656,7 @@
     },
     "mac/G1KZMCH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1KZMCH/A",
       "price": 1459900,
       "target_tag": "",
@@ -3701,7 +3728,7 @@
     },
     "mac/G1LQ0CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1LQ0CH/A",
       "price": 1149900,
       "target_tag": "",
@@ -3737,7 +3764,7 @@
     },
     "mac/G1M23CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1M23CH/A",
       "price": 1789900,
       "target_tag": "",
@@ -4106,7 +4133,7 @@
     },
     "watch/FEWJ4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEWJ4CH/B",
       "price": 489900,
       "target_tag": "",
