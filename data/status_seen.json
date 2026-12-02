@@ -640,7 +640,6 @@
         "MG394CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A"
       ]
@@ -720,8 +719,7 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2U4CH/A",
-        "MK2V4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R609": {
@@ -1053,8 +1051,7 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2U4CH/A",
-        "MK2W4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R683": {
@@ -1301,6 +1298,6 @@
       ]
     }
   },
-  "updated": "2026-12-02 15:32 北京时间",
+  "updated": "2026-12-02 15:52 北京时间",
   "v": 2
 }
