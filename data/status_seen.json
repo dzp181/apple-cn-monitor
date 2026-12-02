@@ -553,7 +553,6 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2U4CH/A",
         "MK2V4CH/A"
       ]
     },
@@ -610,7 +609,6 @@
         "MG364CH/A",
         "MG394CH/A",
         "MG3G4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A"
       ]
@@ -1296,6 +1294,6 @@
       ]
     }
   },
-  "updated": "2026-12-02 13:52 北京时间",
+  "updated": "2026-12-02 14:12 北京时间",
   "v": 2
 }
