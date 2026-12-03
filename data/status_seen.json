@@ -51,8 +51,7 @@
         "MG394CH/A",
         "MG3E4CH/A",
         "MK2N4CH/A",
-        "MK2P4CH/A",
-        "MK2U4CH/A"
+        "MK2P4CH/A"
       ]
     },
     "R388": {
@@ -239,7 +238,6 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A"
       ]
@@ -1345,6 +1343,6 @@
       ]
     }
   },
-  "updated": "2026-12-03 22:12 北京时间",
+  "updated": "2026-12-03 22:32 北京时间",
   "v": 2
 }
