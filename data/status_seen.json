@@ -743,7 +743,6 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A",
         "MK2W4CH/A"
@@ -752,6 +751,7 @@
     "R581": {
       "at": {
         "MG334CH/A": 1794945129,
+        "MG344CH/A": 1796268727,
         "MG364CH/A": 1794945129,
         "MG3A4CH/A": 1794945129,
         "MG3E4CH/A": 1794945129,
@@ -765,6 +765,7 @@
       },
       "parts": [
         "MG334CH/A",
+        "MG344CH/A",
         "MG364CH/A",
         "MG3A4CH/A",
         "MG3E4CH/A",
@@ -783,7 +784,7 @@
         "MK2M4CH/A": 1795441936,
         "MK2N4CH/A": 1796177527,
         "MK2P4CH/A": 1796177527,
-        "MK2Q4CH/A": 1796177527,
+        "MK2Q4CH/A": 1796268727,
         "MK2U4CH/A": 1796220738,
         "MK2V4CH/A": 1795660325,
         "MK2W4CH/A": 1795853532
@@ -795,6 +796,7 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
+        "MK2Q4CH/A",
         "MK2U4CH/A"
       ]
     },
@@ -810,9 +812,9 @@
         "MK2N4CH/A": 1796177528,
         "MK2P4CH/A": 1796177528,
         "MK2Q4CH/A": 1796177528,
-        "MK2U4CH/A": 1795253528,
-        "MK2V4CH/A": 1795932733,
-        "MK2W4CH/A": 1795788731
+        "MK2U4CH/A": 1796268728,
+        "MK2V4CH/A": 1796268728,
+        "MK2W4CH/A": 1796268728
       },
       "parts": [
         "MG334CH/A",
@@ -823,7 +825,10 @@
         "MG3F4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A"
+        "MK2Q4CH/A",
+        "MK2U4CH/A",
+        "MK2V4CH/A",
+        "MK2W4CH/A"
       ]
     },
     "R637": {
@@ -939,7 +944,6 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A",
         "MK2U4CH/A"
       ]
     },
@@ -994,8 +998,7 @@
         "MG394CH/A",
         "MG3A4CH/A",
         "MG3E4CH/A",
-        "MK2P4CH/A",
-        "MK2Q4CH/A"
+        "MK2P4CH/A"
       ]
     },
     "R646": {
@@ -1106,7 +1109,6 @@
         "MG3A4CH/A",
         "MG3C4CH/A",
         "MG3G4CH/A",
-        "MK2M4CH/A",
         "MK2P4CH/A"
       ]
     },
@@ -1346,6 +1348,6 @@
       ]
     }
   },
-  "updated": "2026-12-03 11:12 北京时间",
+  "updated": "2026-12-03 11:32 北京时间",
   "v": 2
 }
