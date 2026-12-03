@@ -429,7 +429,6 @@
         "MG364CH/A",
         "MG3G4CH/A",
         "MK2P4CH/A",
-        "MK2U4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -458,6 +457,7 @@
     },
     "R557": {
       "at": {
+        "MG344CH/A": 1796279530,
         "MK2M4CH/A": 1795350731,
         "MK2N4CH/A": 1795399927,
         "MK2P4CH/A": 1796179930,
@@ -469,6 +469,7 @@
       "parts": [
         "MG314CH/A",
         "MG334CH/A",
+        "MG344CH/A",
         "MG364CH/A",
         "MG3C4CH/A",
         "MG3E4CH/A",
@@ -583,7 +584,6 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A",
         "MK2V4CH/A"
       ]
     },
@@ -672,7 +672,6 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A",
         "MK2W4CH/A"
@@ -1360,6 +1359,6 @@
       ]
     }
   },
-  "updated": "2026-12-03 14:12 北京时间",
+  "updated": "2026-12-03 14:32 北京时间",
   "v": 2
 }
