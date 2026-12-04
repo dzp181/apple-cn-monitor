@@ -377,7 +377,6 @@
         "MG394CH/A",
         "MG3E4CH/A",
         "MG3G4CH/A",
-        "MK2M4CH/A",
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2U4CH/A",
@@ -523,7 +522,6 @@
         "MK2M4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2U4CH/A",
         "MK2V4CH/A"
       ]
     },
@@ -661,7 +659,6 @@
         "MG394CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2U4CH/A"
@@ -832,8 +829,7 @@
         "MG3E4CH/A",
         "MG3F4CH/A",
         "MG3G4CH/A",
-        "MK2P4CH/A",
-        "MK2U4CH/A"
+        "MK2P4CH/A"
       ]
     },
     "R638": {
@@ -861,8 +857,7 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2T4CH/A",
-        "MK2U4CH/A"
+        "MK2T4CH/A"
       ]
     },
     "R639": {
@@ -1347,6 +1342,6 @@
       ]
     }
   },
-  "updated": "2026-12-04 17:12 北京时间",
+  "updated": "2026-12-04 17:32 北京时间",
   "v": 2
 }
