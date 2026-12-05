@@ -392,13 +392,13 @@
         "MG3F4CH/A": 1794961928,
         "MG3G4CH/A": 1794961928,
         "MK2M4CH/A": 1795479135,
-        "MK2N4CH/A": 1796135538,
+        "MK2N4CH/A": 1796435529,
         "MK2P4CH/A": 1796088730,
-        "MK2Q4CH/A": 1796287932,
+        "MK2Q4CH/A": 1796435529,
         "MK2T4CH/A": 1796350330,
         "MK2U4CH/A": 1796338328,
-        "MK2V4CH/A": 1796173932,
-        "MK2W4CH/A": 1796173932
+        "MK2V4CH/A": 1796435529,
+        "MK2W4CH/A": 1796435529
       },
       "parts": [
         "MG334CH/A",
@@ -407,27 +407,36 @@
         "MG3F4CH/A",
         "MG3G4CH/A",
         "MK2M4CH/A",
+        "MK2N4CH/A",
         "MK2P4CH/A",
+        "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A"
+        "MK2U4CH/A",
+        "MK2V4CH/A",
+        "MK2W4CH/A"
       ]
     },
     "R532": {
       "at": {
-        "MK2M4CH/A": 1796117530,
-        "MK2N4CH/A": 1795511525,
+        "MK2M4CH/A": 1796435529,
+        "MK2N4CH/A": 1796435529,
         "MK2P4CH/A": 1796117530,
-        "MK2Q4CH/A": 1796173933,
+        "MK2Q4CH/A": 1796435529,
         "MK2U4CH/A": 1796350330,
-        "MK2V4CH/A": 1796179929,
-        "MK2W4CH/A": 1796297537
+        "MK2V4CH/A": 1796435529,
+        "MK2W4CH/A": 1796435529
       },
       "parts": [
         "MG334CH/A",
         "MG364CH/A",
         "MG3G4CH/A",
+        "MK2M4CH/A",
+        "MK2N4CH/A",
         "MK2P4CH/A",
-        "MK2U4CH/A"
+        "MK2Q4CH/A",
+        "MK2U4CH/A",
+        "MK2V4CH/A",
+        "MK2W4CH/A"
       ]
     },
     "R534": {
@@ -482,7 +491,7 @@
         "MK2N4CH/A": 1796194329,
         "MK2P4CH/A": 1796194329,
         "MK2Q4CH/A": 1796194329,
-        "MK2T4CH/A": 1796265134,
+        "MK2T4CH/A": 1796435530,
         "MK2U4CH/A": 1796265134,
         "MK2V4CH/A": 1796265134,
         "MK2W4CH/A": 1796265134
@@ -496,6 +505,7 @@
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
+        "MK2T4CH/A",
         "MK2U4CH/A"
       ]
     },
@@ -573,7 +583,6 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2V4CH/A",
         "MK2W4CH/A"
@@ -1346,6 +1355,6 @@
       ]
     }
   },
-  "updated": "2026-12-05 09:32 北京时间",
+  "updated": "2026-12-05 09:52 北京时间",
   "v": 2
 }
