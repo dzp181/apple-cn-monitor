@@ -50,7 +50,6 @@
         "MG394CH/A",
         "MG3E4CH/A",
         "MK2P4CH/A",
-        "MK2T4CH/A",
         "MK2U4CH/A"
       ]
     },
@@ -887,7 +886,8 @@
         "MK2N4CH/A": 1796183533,
         "MK2P4CH/A": 1796183533,
         "MK2Q4CH/A": 1796386331,
-        "MK2U4CH/A": 1796339526,
+        "MK2T4CH/A": 1796436729,
+        "MK2U4CH/A": 1796436729,
         "MK2V4CH/A": 1796271132,
         "MK2W4CH/A": 1796271132
       },
@@ -900,7 +900,9 @@
         "MG3F4CH/A",
         "MG3G4CH/A",
         "MK2M4CH/A",
-        "MK2P4CH/A"
+        "MK2P4CH/A",
+        "MK2T4CH/A",
+        "MK2U4CH/A"
       ]
     },
     "R643": {
@@ -947,7 +949,7 @@
         "MK2N4CH/A": 1795313533,
         "MK2P4CH/A": 1796260338,
         "MK2Q4CH/A": 1796175131,
-        "MK2T4CH/A": 1796307135,
+        "MK2T4CH/A": 1796436729,
         "MK2U4CH/A": 1796266328,
         "MK2V4CH/A": 1796339526,
         "MK2W4CH/A": 1796339526
@@ -960,6 +962,7 @@
         "MG3G4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
+        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A"
       ]
@@ -999,7 +1002,7 @@
         "MK2N4CH/A": 1795913526,
         "MK2P4CH/A": 1796327538,
         "MK2Q4CH/A": 1796181133,
-        "MK2T4CH/A": 1796266328,
+        "MK2T4CH/A": 1796436730,
         "MK2U4CH/A": 1796266328,
         "MK2V4CH/A": 1796266328,
         "MK2W4CH/A": 1796266328
@@ -1012,7 +1015,7 @@
         "MG3E4CH/A",
         "MK2M4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A",
+        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A"
       ]
@@ -1096,7 +1099,6 @@
       "parts": [
         "MG334CH/A",
         "MG364CH/A",
-        "MG3A4CH/A",
         "MG3C4CH/A",
         "MG3G4CH/A",
         "MK2P4CH/A",
@@ -1154,9 +1156,7 @@
         "MG374CH/A",
         "MG394CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
-        "MK2Q4CH/A",
         "MK2U4CH/A",
         "MK2W4CH/A"
       ]
@@ -1355,6 +1355,6 @@
       ]
     }
   },
-  "updated": "2026-12-05 09:52 北京时间",
+  "updated": "2026-12-05 10:12 北京时间",
   "v": 2
 }
