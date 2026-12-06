@@ -368,7 +368,7 @@
         "MK2N4CH/A": 1796344337,
         "MK2P4CH/A": 1796338328,
         "MK2Q4CH/A": 1796417526,
-        "MK2T4CH/A": 1796259128,
+        "MK2T4CH/A": 1796520732,
         "MK2U4CH/A": 1796259128,
         "MK2V4CH/A": 1796484729,
         "MK2W4CH/A": 1796484729
@@ -380,6 +380,7 @@
         "MG3E4CH/A",
         "MG3G4CH/A",
         "MK2P4CH/A",
+        "MK2T4CH/A",
         "MK2U4CH/A",
         "MK2V4CH/A",
         "MK2W4CH/A"
@@ -433,9 +434,10 @@
     "R534": {
       "at": {
         "MK2M4CH/A": 1795353132,
-        "MK2N4CH/A": 1795405929,
+        "MK2N4CH/A": 1796520733,
         "MK2P4CH/A": 1796179929,
         "MK2Q4CH/A": 1796329927,
+        "MK2T4CH/A": 1796520733,
         "MK2U4CH/A": 1796329927,
         "MK2V4CH/A": 1795659128,
         "MK2W4CH/A": 1795829532
@@ -448,8 +450,10 @@
         "MG3A4CH/A",
         "MG3E4CH/A",
         "MG3F4CH/A",
+        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
+        "MK2T4CH/A",
         "MK2U4CH/A"
       ]
     },
@@ -457,12 +461,12 @@
       "at": {
         "MG344CH/A": 1796385125,
         "MK2M4CH/A": 1795350731,
-        "MK2N4CH/A": 1795399927,
+        "MK2N4CH/A": 1796520733,
         "MK2P4CH/A": 1796179930,
         "MK2Q4CH/A": 1796479932,
         "MK2U4CH/A": 1796265133,
         "MK2V4CH/A": 1795656732,
-        "MK2W4CH/A": 1795920728
+        "MK2W4CH/A": 1796520733
       },
       "parts": [
         "MG314CH/A",
@@ -472,7 +476,9 @@
         "MG3C4CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
-        "MK2P4CH/A"
+        "MK2N4CH/A",
+        "MK2P4CH/A",
+        "MK2W4CH/A"
       ]
     },
     "R571": {
@@ -573,7 +579,6 @@
         "MG3E4CH/A",
         "MG3G4CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A"
       ]
@@ -608,11 +613,9 @@
         "MG3E4CH/A",
         "MG3F4CH/A",
         "MG3G4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2W4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R576": {
@@ -1339,6 +1342,6 @@
       ]
     }
   },
-  "updated": "2026-12-06 09:12 北京时间",
+  "updated": "2026-12-06 09:32 北京时间",
   "v": 2
 }
