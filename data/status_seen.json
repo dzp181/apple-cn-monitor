@@ -229,9 +229,6 @@
       },
       "parts": [
         "MG334CH/A",
-        "MG364CH/A",
-        "MG374CH/A",
-        "MG394CH/A",
         "MG3A4CH/A",
         "MG3C4CH/A",
         "MG3E4CH/A",
@@ -467,9 +464,7 @@
         "MG3C4CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
-        "MK2P4CH/A",
-        "MK2W4CH/A"
+        "MK2P4CH/A"
       ]
     },
     "R571": {
@@ -1341,6 +1336,6 @@
       ]
     }
   },
-  "updated": "2026-12-06 11:32 北京时间",
+  "updated": "2026-12-06 11:52 北京时间",
   "v": 2
 }
