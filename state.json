@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-07 10:30 北京时间",
+  "last_run": "2026-12-07 11:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -2990,7 +2990,7 @@
     },
     "mac/FX2T3CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FX2T3CH/A",
       "price": 1839900,
       "target_tag": "",
@@ -3053,7 +3053,7 @@
     },
     "mac/FYJJ3CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FYJJ3CH/A",
       "price": 1391900,
       "target_tag": "",
@@ -3566,7 +3566,7 @@
     },
     "mac/G1KJ2CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "G1KJ2CH/A",
       "price": 1389900,
       "target_tag": "",
