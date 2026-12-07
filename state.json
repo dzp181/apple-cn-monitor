@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-01 12:30 北京时间",
+  "last_run": "2026-12-07 10:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -137,7 +137,7 @@
     },
     "accessories/FFEY4CH/A": {
       "category": "accessories",
-      "gone": false,
+      "gone": true,
       "part": "FFEY4CH/A",
       "price": 1019900,
       "target_tag": "",
@@ -263,7 +263,7 @@
     },
     "ipad/FCA14CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FCA14CH/A",
       "price": 509900,
       "target_tag": "",
@@ -677,7 +677,7 @@
     },
     "ipad/FD3Y4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD3Y4CH/A",
       "price": 319900,
       "target_tag": "",
@@ -686,7 +686,7 @@
     },
     "ipad/FD4A4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD4A4CH/A",
       "price": 319900,
       "target_tag": "",
@@ -704,7 +704,7 @@
     },
     "ipad/FD4E4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD4E4CH/A",
       "price": 319900,
       "target_tag": "",
@@ -713,7 +713,7 @@
     },
     "ipad/FD4G4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD4G4CH/A",
       "price": 369900,
       "target_tag": "",
@@ -722,7 +722,7 @@
     },
     "ipad/FD4H4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD4H4CH/A",
       "price": 369900,
       "target_tag": "",
@@ -740,7 +740,7 @@
     },
     "ipad/FD4P4CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FD4P4CH/A",
       "price": 369900,
       "target_tag": "",
@@ -848,7 +848,7 @@
     },
     "ipad/FK7M3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FK7M3CH/A",
       "price": 359900,
       "target_tag": "",
@@ -857,7 +857,7 @@
     },
     "ipad/FK7R3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FK7R3CH/A",
       "price": 359900,
       "target_tag": "",
@@ -929,7 +929,7 @@
     },
     "ipad/FNXF3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNXF3CH/A",
       "price": 711900,
       "target_tag": "",
@@ -938,7 +938,7 @@
     },
     "ipad/FNXG3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNXG3CH/A",
       "price": 711900,
       "target_tag": "",
@@ -1001,7 +1001,7 @@
     },
     "ipad/FNXR3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNXR3CH/A",
       "price": 938900,
       "target_tag": "",
@@ -1019,7 +1019,7 @@
     },
     "ipad/FNXU3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNXU3CH/A",
       "price": 1083900,
       "target_tag": "",
@@ -1073,7 +1073,7 @@
     },
     "ipad/FNYN3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FNYN3CH/A",
       "price": 740900,
       "target_tag": "",
@@ -1190,7 +1190,7 @@
     },
     "ipad/FPQ13CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FPQ13CH/A",
       "price": 279900,
       "target_tag": "",
@@ -1208,7 +1208,7 @@
     },
     "ipad/FPQ33CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FPQ33CH/A",
       "price": 279900,
       "target_tag": "",
@@ -1217,7 +1217,7 @@
     },
     "ipad/FPQ93CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FPQ93CH/A",
       "price": 329900,
       "target_tag": "",
@@ -1226,7 +1226,7 @@
     },
     "ipad/FPQA3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FPQA3CH/A",
       "price": 329900,
       "target_tag": "",
@@ -1235,7 +1235,7 @@
     },
     "ipad/FPQC3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FPQC3CH/A",
       "price": 329900,
       "target_tag": "",
@@ -1262,7 +1262,7 @@
     },
     "ipad/FUU83CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUU83CH/A",
       "price": 409900,
       "target_tag": "",
@@ -1307,7 +1307,7 @@
     },
     "ipad/FUWF3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUWF3CH/A",
       "price": 389900,
       "target_tag": "",
@@ -1379,7 +1379,7 @@
     },
     "ipad/FUXW3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUXW3CH/A",
       "price": 489900,
       "target_tag": "",
@@ -1568,7 +1568,7 @@
     },
     "ipad/FVV83CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FVV83CH/A",
       "price": 829900,
       "target_tag": "",
@@ -1622,7 +1622,7 @@
     },
     "ipad/FVW93CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FVW93CH/A",
       "price": 969900,
       "target_tag": "",
@@ -1640,7 +1640,7 @@
     },
     "ipad/FVWC3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FVWC3CH/A",
       "price": 1119900,
       "target_tag": "",
@@ -1649,7 +1649,7 @@
     },
     "ipad/FVWD3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FVWD3CH/A",
       "price": 1119900,
       "target_tag": "",
@@ -1685,7 +1685,7 @@
     },
     "ipad/FVX23CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FVX23CH/A",
       "price": 1029900,
       "target_tag": "",
@@ -1874,7 +1874,7 @@
     },
     "ipad/FWT33CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FWT33CH/A",
       "price": 1679900,
       "target_tag": "",
@@ -1919,7 +1919,7 @@
     },
     "ipad/FXN63CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FXN63CH/A",
       "price": 409900,
       "target_tag": "",
@@ -1928,7 +1928,7 @@
     },
     "ipad/FXN73CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FXN73CH/A",
       "price": 409900,
       "target_tag": "",
@@ -1937,7 +1937,7 @@
     },
     "ipad/FXN83CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FXN83CH/A",
       "price": 409900,
       "target_tag": "",
@@ -1946,7 +1946,7 @@
     },
     "ipad/FXN93CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FXN93CH/A",
       "price": 409900,
       "target_tag": "",
@@ -2225,7 +2225,7 @@
     },
     "mac/FDE14CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FDE14CH/A",
       "price": 1289900,
       "target_tag": "",
@@ -2252,7 +2252,7 @@
     },
     "mac/FDE54CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FDE54CH/A",
       "price": 1289900,
       "target_tag": "",
@@ -2540,7 +2540,7 @@
     },
     "mac/FFEY4CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FFEY4CH/A",
       "price": 1019900,
       "target_tag": "",
@@ -2801,7 +2801,7 @@
     },
     "mac/FU973CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FU973CH/A",
       "price": 3699900,
       "target_tag": "",
@@ -2981,7 +2981,7 @@
     },
     "mac/FX2K3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FX2K3CH/A",
       "price": 2459900,
       "target_tag": "",
@@ -3062,7 +3062,7 @@
     },
     "mac/FYJK3CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FYJK3CH/A",
       "price": 1136900,
       "target_tag": "",
@@ -3098,7 +3098,7 @@
     },
     "mac/G1AUDCH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1AUDCH/A",
       "price": 3769900,
       "target_tag": "",
@@ -3107,7 +3107,7 @@
     },
     "mac/G1CD3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CD3CH/A",
       "price": 1749900,
       "target_tag": "",
@@ -3116,7 +3116,7 @@
     },
     "mac/G1CD7CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CD7CH/A",
       "price": 2069900,
       "target_tag": "",
@@ -3350,7 +3350,7 @@
     },
     "mac/G1JV0CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JV0CH/A",
       "price": 1279900,
       "target_tag": "",
@@ -3359,7 +3359,7 @@
     },
     "mac/G1JV1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JV1CH/A",
       "price": 1629900,
       "target_tag": "",
@@ -3377,7 +3377,7 @@
     },
     "mac/G1JV7CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JV7CH/A",
       "price": 1759900,
       "target_tag": "",
@@ -3386,7 +3386,7 @@
     },
     "mac/G1JV8CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JV8CH/A",
       "price": 1819900,
       "target_tag": "",
@@ -3647,7 +3647,7 @@
     },
     "mac/G1KNACH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1KNACH/A",
       "price": 2599900,
       "target_tag": "",
@@ -3701,7 +3701,7 @@
     },
     "mac/G1L70CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1L70CH/A",
       "price": 1359900,
       "target_tag": "",
@@ -3710,7 +3710,7 @@
     },
     "mac/G1L90CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1L90CH/A",
       "price": 909900,
       "target_tag": "",
@@ -3845,7 +3845,7 @@
     },
     "mac/G1MV1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1MV1CH/A",
       "price": 2439900,
       "target_tag": "",
@@ -3854,7 +3854,7 @@
     },
     "mac/G1MZ1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1MZ1CH/A",
       "price": 2439900,
       "target_tag": "",
@@ -3881,7 +3881,7 @@
     },
     "watch/FEH64CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEH64CH/B",
       "price": 169900,
       "target_tag": "",
@@ -3908,7 +3908,7 @@
     },
     "watch/FEHH4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEHH4CH/B",
       "price": 189900,
       "target_tag": "",
@@ -3917,7 +3917,7 @@
     },
     "watch/FEHK4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEHK4CH/B",
       "price": 189900,
       "target_tag": "",
@@ -3935,7 +3935,7 @@
     },
     "watch/FEHR4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEHR4CH/B",
       "price": 189900,
       "target_tag": "",
@@ -3944,7 +3944,7 @@
     },
     "watch/FEPM4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEPM4CH/B",
       "price": 199900,
       "target_tag": "",
@@ -3953,7 +3953,7 @@
     },
     "watch/FEPN4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEPN4CH/B",
       "price": 199900,
       "target_tag": "",
@@ -4016,7 +4016,7 @@
     },
     "watch/FEUG4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUG4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4025,7 +4025,7 @@
     },
     "watch/FEUH4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUH4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4034,7 +4034,7 @@
     },
     "watch/FEUN4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUN4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4043,7 +4043,7 @@
     },
     "watch/FEUP4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUP4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4052,7 +4052,7 @@
     },
     "watch/FEUT4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUT4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4061,7 +4061,7 @@
     },
     "watch/FEUU4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEUU4CH/B",
       "price": 219900,
       "target_tag": "",
@@ -4070,7 +4070,7 @@
     },
     "watch/FEVH4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVH4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4079,7 +4079,7 @@
     },
     "watch/FEVN4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVN4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4088,7 +4088,7 @@
     },
     "watch/FEVP4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVP4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4097,7 +4097,7 @@
     },
     "watch/FEVT4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVT4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4106,7 +4106,7 @@
     },
     "watch/FEVU4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVU4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4115,7 +4115,7 @@
     },
     "watch/FEVW4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVW4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4124,7 +4124,7 @@
     },
     "watch/FEVX4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FEVX4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4151,7 +4151,7 @@
     },
     "watch/FF954CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF954CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4160,7 +4160,7 @@
     },
     "watch/FF964CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF964CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4169,7 +4169,7 @@
     },
     "watch/FF984CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF984CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4178,7 +4178,7 @@
     },
     "watch/FF9A4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF9A4CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4187,7 +4187,7 @@
     },
     "watch/FF9G4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF9G4CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4196,7 +4196,7 @@
     },
     "watch/FF9J4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FF9J4CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4205,7 +4205,7 @@
     },
     "watch/FFDD4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FFDD4CH/B",
       "price": 309900,
       "target_tag": "",
@@ -4214,7 +4214,7 @@
     },
     "watch/FFDE4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FFDE4CH/B",
       "price": 309900,
       "target_tag": "",
@@ -4232,7 +4232,7 @@
     },
     "watch/FFDH4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FFDH4CH/B",
       "price": 309900,
       "target_tag": "",
@@ -4241,7 +4241,7 @@
     },
     "watch/FFDK4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FFDK4CH/B",
       "price": 309900,
       "target_tag": "",
@@ -4250,7 +4250,7 @@
     },
     "watch/FFDL4CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FFDL4CH/B",
       "price": 309900,
       "target_tag": "",
