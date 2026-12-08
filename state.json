@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-08 20:30 北京时间",
+  "last_run": "2026-12-08 21:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -683,6 +683,24 @@
       "target_tag": "",
       "title": "翻新 13 英寸 iPad Air (M3) 无线局域网机型 512GB - 星光色",
       "url": "https://www.apple.com.cn/shop/product/fcnx4ch/a"
+    },
+    "ipad/FCNY4CH/A": {
+      "category": "ipad",
+      "gone": false,
+      "part": "FCNY4CH/A",
+      "price": 809900,
+      "target_tag": "",
+      "title": "翻新 13 英寸 iPad Air (M3) 无线局域网机型 512GB - 紫色",
+      "url": "https://www.apple.com.cn/shop/product/fcny4ch/a"
+    },
+    "ipad/FCQ24CH/A": {
+      "category": "ipad",
+      "gone": false,
+      "part": "FCQ24CH/A",
+      "price": 949900,
+      "target_tag": "",
+      "title": "翻新 13 英寸 iPad Air (M3) 无线局域网机型 1TB - 星光色",
+      "url": "https://www.apple.com.cn/shop/product/fcq24ch/a"
     },
     "ipad/FCQ34CH/A": {
       "category": "ipad",
