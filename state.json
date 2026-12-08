@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-08 12:30 北京时间",
+  "last_run": "2026-12-08 13:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -3798,6 +3798,15 @@
       "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 15 核中央处理器和 16 核图形处理器) - 银色",
       "url": "https://www.apple.com.cn/shop/product/g1mhach/a"
     },
+    "mac/G1MHECH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1MHECH/A",
+      "price": 2079900,
+      "target_tag": "",
+      "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 15 核中央处理器和 16 核图形处理器) - 银色",
+      "url": "https://www.apple.com.cn/shop/product/g1mhech/a"
+    },
     "mac/G1ML0CH/A": {
       "category": "mac",
       "gone": false,
@@ -3824,6 +3833,24 @@
       "target_tag": "",
       "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 15 核中央处理器和 16 核图形处理器) - 深空黑色",
       "url": "https://www.apple.com.cn/shop/product/g1mlach/a"
+    },
+    "mac/G1MLBCH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1MLBCH/A",
+      "price": 2109900,
+      "target_tag": "",
+      "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 15 核中央处理器和 16 核图形处理器) 和纳米纹理显示屏 - 深空黑色",
+      "url": "https://www.apple.com.cn/shop/product/g1mlbch/a"
+    },
+    "mac/G1MLECH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1MLECH/A",
+      "price": 2079900,
+      "target_tag": "",
+      "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 15 核中央处理器和 16 核图形处理器) - 深空黑色",
+      "url": "https://www.apple.com.cn/shop/product/g1mlech/a"
     },
     "mac/G1MM1CH/A": {
       "category": "mac",
