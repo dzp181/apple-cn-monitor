@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-15 13:30 北京时间",
+  "last_run": "2026-12-15 14:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -1352,7 +1352,7 @@
     },
     "ipad/FUWG3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUWG3CH/A",
       "price": 439900,
       "target_tag": "",
@@ -3123,6 +3123,15 @@
       "title": "翻新 13 英寸 MacBook Air Apple M2 芯片 (配备 8 核中央处理器和 10 核图形处理器) - 深空灰色",
       "url": "https://www.apple.com.cn/shop/product/g15t2ch/a"
     },
+    "mac/G15T3CH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G15T3CH/A",
+      "price": 969900,
+      "target_tag": "",
+      "title": "翻新 13 英寸 MacBook Air Apple M2 芯片 (配备 8 核中央处理器和 10 核图形处理器) - 深空灰色",
+      "url": "https://www.apple.com.cn/shop/product/g15t3ch/a"
+    },
     "mac/G15W3CH/A": {
       "category": "mac",
       "gone": false,
@@ -3176,6 +3185,15 @@
       "target_tag": "",
       "title": "翻新 13 英寸 MacBook Air Apple M2 芯片 (配备 8 核中央处理器和 10 核图形处理器) - 午夜色",
       "url": "https://www.apple.com.cn/shop/product/g1612ch/a"
+    },
+    "mac/G1613CH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1613CH/A",
+      "price": 969900,
+      "target_tag": "",
+      "title": "翻新 13 英寸 MacBook Air Apple M2 芯片 (配备 8 核中央处理器和 10 核图形处理器) - 午夜色",
+      "url": "https://www.apple.com.cn/shop/product/g1613ch/a"
     },
     "mac/G1AG7CH/A": {
       "category": "mac",
@@ -3782,7 +3800,7 @@
     },
     "mac/G1L01CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "G1L01CH/A",
       "price": 1039900,
       "target_tag": "",
