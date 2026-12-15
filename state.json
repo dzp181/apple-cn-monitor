@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-16 01:30 北京时间",
+  "last_run": "2026-12-16 02:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -3584,12 +3584,30 @@
     },
     "mac/G1JV8CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "G1JV8CH/A",
       "price": 1819900,
       "target_tag": "",
       "title": "翻新 Mac mini Apple M4 Pro 芯片 (配备 14 核中央处理器和 20 核图形处理器) 和 10Gb 以太网端口",
       "url": "https://www.apple.com.cn/shop/product/g1jv8ch/a"
+    },
+    "mac/G1JV9CH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1JV9CH/A",
+      "price": 2019900,
+      "target_tag": "",
+      "title": "翻新 Mac mini Apple M4 Pro 芯片 (配备 14 核中央处理器和 20 核图形处理器) 和千兆以太网端口",
+      "url": "https://www.apple.com.cn/shop/product/g1jv9ch/a"
+    },
+    "mac/G1JVACH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1JVACH/A",
+      "price": 2079900,
+      "target_tag": "",
+      "title": "翻新 Mac mini Apple M4 Pro 芯片 (配备 14 核中央处理器和 20 核图形处理器) 和 10Gb 以太网端口",
+      "url": "https://www.apple.com.cn/shop/product/g1jvach/a"
     },
     "mac/G1JVGCH/A": {
       "category": "mac",
