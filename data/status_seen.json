@@ -114,7 +114,6 @@
         "MG334CH/A",
         "MG364CH/A",
         "MG394CH/A",
-        "MG3A4CH/A",
         "MG3C4CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
@@ -150,8 +149,7 @@
         "MK2M4CH/A",
         "MK2N4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
-        "MK2U4CH/A"
+        "MK2T4CH/A"
       ]
     },
     "R401": {
@@ -1474,6 +1472,6 @@
       ]
     }
   },
-  "updated": "2026-12-15 13:32 北京时间",
+  "updated": "2026-12-15 13:52 北京时间",
   "v": 2
 }
