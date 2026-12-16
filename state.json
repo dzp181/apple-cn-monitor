@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-16 05:30 北京时间",
+  "last_run": "2026-12-16 15:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -1478,7 +1478,7 @@
     },
     "ipad/FV783CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FV783CH/A",
       "price": 619900,
       "target_tag": "",
@@ -2675,7 +2675,7 @@
     },
     "mac/FGE64CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FGE64CH/A",
       "price": 2509900,
       "target_tag": "",
@@ -2828,7 +2828,7 @@
     },
     "mac/FU963CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FU963CH/A",
       "price": 1559900,
       "target_tag": "",
@@ -3269,7 +3269,7 @@
     },
     "mac/G1CD8CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CD8CH/A",
       "price": 2449900,
       "target_tag": "",
@@ -4061,7 +4061,7 @@
     },
     "mac/G1L82CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1L82CH/A",
       "price": 1299900,
       "target_tag": "",
@@ -4097,7 +4097,7 @@
     },
     "mac/G1LB2CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1LB2CH/A",
       "price": 1299900,
       "target_tag": "",
@@ -4502,7 +4502,7 @@
     },
     "watch/FEHH4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEHH4CH/B",
       "price": 189900,
       "target_tag": "",
@@ -4727,7 +4727,7 @@
     },
     "watch/FEWJ4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEWJ4CH/B",
       "price": 489900,
       "target_tag": "",
@@ -4850,6 +4850,15 @@
       "target_tag": "",
       "title": "翻新 Apple Watch Series 11 (GPS + 蜂窝网络)；46 毫米银色铝金属表壳；雾紫色运动型表带 (M/L 号)",
       "url": "https://www.apple.com.cn/shop/product/ffdl4ch/b"
+    },
+    "watch/FX203CH/B": {
+      "category": "watch",
+      "gone": false,
+      "part": "FX203CH/B",
+      "price": 209900,
+      "target_tag": "",
+      "title": "翻新 Apple Watch Series 10 (GPS)；46 毫米银色铝金属表壳；丹宁色运动型表带 (S/M 号)",
+      "url": "https://www.apple.com.cn/shop/product/fx203ch/b"
     }
   },
   "seeded": true
