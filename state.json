@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-16 15:30 北京时间",
+  "last_run": "2026-12-17 12:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -713,7 +713,7 @@
     },
     "ipad/FD3Y4CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FD3Y4CH/A",
       "price": 319900,
       "target_tag": "",
@@ -722,7 +722,7 @@
     },
     "ipad/FD4A4CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FD4A4CH/A",
       "price": 319900,
       "target_tag": "",
@@ -1244,7 +1244,7 @@
     },
     "ipad/FPQ33CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FPQ33CH/A",
       "price": 279900,
       "target_tag": "",
@@ -1496,7 +1496,7 @@
     },
     "ipad/FV7A3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FV7A3CH/A",
       "price": 619900,
       "target_tag": "",
@@ -3134,7 +3134,7 @@
     },
     "mac/G15W3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G15W3CH/A",
       "price": 649900,
       "target_tag": "",
@@ -3332,7 +3332,7 @@
     },
     "mac/G1CF5CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CF5CH/A",
       "price": 699900,
       "target_tag": "",
@@ -3368,7 +3368,7 @@
     },
     "mac/G1CG1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CG1CH/A",
       "price": 959900,
       "target_tag": "",
@@ -3575,7 +3575,7 @@
     },
     "mac/G1JV1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JV1CH/A",
       "price": 1629900,
       "target_tag": "",
@@ -3935,7 +3935,7 @@
     },
     "mac/G1KZ6CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1KZ6CH/A",
       "price": 3989900,
       "target_tag": "",
@@ -4016,7 +4016,7 @@
     },
     "mac/G1L02CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1L02CH/A",
       "price": 1169900,
       "target_tag": "",
@@ -4115,7 +4115,7 @@
     },
     "mac/G1LQ0CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1LQ0CH/A",
       "price": 1149900,
       "target_tag": "",
@@ -4133,7 +4133,7 @@
     },
     "mac/G1LV2CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1LV2CH/A",
       "price": 1469900,
       "target_tag": "",
@@ -4151,7 +4151,7 @@
     },
     "mac/G1LW1CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1LW1CH/A",
       "price": 1269900,
       "target_tag": "",
@@ -4286,7 +4286,7 @@
     },
     "mac/G1ML0CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1ML0CH/A",
       "price": 1799900,
       "target_tag": "",
@@ -4853,7 +4853,7 @@
     },
     "watch/FX203CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FX203CH/B",
       "price": 209900,
       "target_tag": "",
