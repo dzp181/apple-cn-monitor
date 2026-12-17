@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-17 21:30 北京时间",
+  "last_run": "2026-12-17 22:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -4529,7 +4529,7 @@
     },
     "watch/FEHR4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEHR4CH/B",
       "price": 189900,
       "target_tag": "",
@@ -4538,7 +4538,7 @@
     },
     "watch/FEPM4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEPM4CH/B",
       "price": 199900,
       "target_tag": "",
@@ -4850,6 +4850,15 @@
       "target_tag": "",
       "title": "翻新 Apple Watch Series 11 (GPS + 蜂窝网络)；46 毫米银色铝金属表壳；雾紫色运动型表带 (M/L 号)",
       "url": "https://www.apple.com.cn/shop/product/ffdl4ch/b"
+    },
+    "watch/FX1R3CH/B": {
+      "category": "watch",
+      "gone": false,
+      "part": "FX1R3CH/B",
+      "price": 189900,
+      "target_tag": "",
+      "title": "翻新 Apple Watch Series 10 (GPS)；42 毫米玫瑰金色铝金属表壳；淡桃粉色运动型表带 (S/M 号)",
+      "url": "https://www.apple.com.cn/shop/product/fx1r3ch/b"
     },
     "watch/FX203CH/B": {
       "category": "watch",
