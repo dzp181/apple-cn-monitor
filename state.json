@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-17 20:30 北京时间",
+  "last_run": "2026-12-17 21:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -1910,7 +1910,7 @@
     },
     "ipad/FWT33CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FWT33CH/A",
       "price": 1679900,
       "target_tag": "",
@@ -4475,7 +4475,7 @@
     },
     "watch/FEH64CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEH64CH/B",
       "price": 169900,
       "target_tag": "",
@@ -4511,7 +4511,7 @@
     },
     "watch/FEHK4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEHK4CH/B",
       "price": 189900,
       "target_tag": "",
