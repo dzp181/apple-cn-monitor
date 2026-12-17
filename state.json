@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-18 03:30 北京时间",
+  "last_run": "2026-12-18 04:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -4754,7 +4754,7 @@
     },
     "watch/FF964CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FF964CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4763,7 +4763,7 @@
     },
     "watch/FF984CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FF984CH/B",
       "price": 289900,
       "target_tag": "",
@@ -4772,7 +4772,7 @@
     },
     "watch/FF9A4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FF9A4CH/B",
       "price": 289900,
       "target_tag": "",
