@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-18 02:30 北京时间",
+  "last_run": "2026-12-18 03:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -4709,7 +4709,7 @@
     },
     "watch/FEVW4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEVW4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4718,7 +4718,7 @@
     },
     "watch/FEVX4CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FEVX4CH/B",
       "price": 239900,
       "target_tag": "",
@@ -4745,7 +4745,7 @@
     },
     "watch/FF954CH/B": {
       "category": "watch",
-      "gone": true,
+      "gone": false,
       "part": "FF954CH/B",
       "price": 289900,
       "target_tag": "",
