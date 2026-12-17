@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-17 17:30 北京时间",
+  "last_run": "2026-12-17 18:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -470,7 +470,7 @@
     },
     "ipad/FCJJ4CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FCJJ4CH/A",
       "price": 729900,
       "target_tag": "",
@@ -1604,7 +1604,7 @@
     },
     "ipad/FVV83CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FVV83CH/A",
       "price": 829900,
       "target_tag": "",
@@ -3359,7 +3359,7 @@
     },
     "mac/G1CF9CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1CF9CH/A",
       "price": 639900,
       "target_tag": "",
@@ -4106,7 +4106,7 @@
     },
     "mac/G1LB3CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "G1LB3CH/A",
       "price": 1619900,
       "target_tag": "",
