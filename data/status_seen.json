@@ -683,7 +683,6 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
-        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -749,7 +748,6 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -784,8 +782,7 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2V4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R579": {
@@ -1555,6 +1552,6 @@
       ]
     }
   },
-  "updated": "2026-12-20 13:52 北京时间",
+  "updated": "2026-12-20 14:12 北京时间",
   "v": 2
 }
