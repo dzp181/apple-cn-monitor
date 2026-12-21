@@ -91,8 +91,7 @@
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
-        "MK2W4CH/A"
+        "MK2T4CH/A"
       ]
     },
     "R389": {
@@ -122,8 +121,7 @@
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
-        "MK2T4CH/A",
-        "MK2W4CH/A"
+        "MK2T4CH/A"
       ]
     },
     "R390": {
@@ -211,8 +209,7 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2W4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R471": {
@@ -459,7 +456,7 @@
         "MK2Q4CH/A": 1796735525,
         "MK2T4CH/A": 1796350330,
         "MK2U4CH/A": 1796338328,
-        "MK2V4CH/A": 1797729134,
+        "MK2V4CH/A": 1797837135,
         "MK2W4CH/A": 1797729134
       },
       "parts": [
@@ -474,6 +471,7 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
+        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -1548,6 +1546,6 @@
       ]
     }
   },
-  "updated": "2026-12-21 14:52 北京时间",
+  "updated": "2026-12-21 15:12 北京时间",
   "v": 2
 }
