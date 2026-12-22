@@ -10,7 +10,7 @@
         "MG3E4CH/A": 1794946331,
         "MG3G4CH/A": 1794946331,
         "MK2M4CH/A": 1797425528,
-        "MK2N4CH/A": 1796734330,
+        "MK2N4CH/A": 1797906731,
         "MK2P4CH/A": 1797427930,
         "MK2Q4CH/A": 1796989932,
         "MK2T4CH/A": 1797121929,
@@ -25,6 +25,7 @@
         "MG3E4CH/A",
         "MG3G4CH/A",
         "MK2M4CH/A",
+        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
@@ -1536,11 +1537,10 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2V4CH/A"
+        "MK2U4CH/A"
       ]
     }
   },
-  "updated": "2026-12-22 10:12 北京时间",
+  "updated": "2026-12-22 10:32 北京时间",
   "v": 2
 }
