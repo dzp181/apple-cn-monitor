@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-22 16:30 北京时间",
+  "last_run": "2026-12-23 15:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -1352,7 +1352,7 @@
     },
     "ipad/FUWG3CH/A": {
       "category": "ipad",
-      "gone": true,
+      "gone": false,
       "part": "FUWG3CH/A",
       "price": 439900,
       "target_tag": "",
@@ -2180,7 +2180,7 @@
     },
     "mac/FC6A4CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FC6A4CH/A",
       "price": 909900,
       "target_tag": "",
@@ -2900,7 +2900,7 @@
     },
     "mac/FW0W3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FW0W3CH/A",
       "price": 649900,
       "target_tag": "",
@@ -2909,7 +2909,7 @@
     },
     "mac/FW0Y3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FW0Y3CH/A",
       "price": 649900,
       "target_tag": "",
@@ -2918,7 +2918,7 @@
     },
     "mac/FW103CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FW103CH/A",
       "price": 779900,
       "target_tag": "",
@@ -4925,7 +4925,7 @@
     },
     "watch/FX1R3CH/B": {
       "category": "watch",
-      "gone": false,
+      "gone": true,
       "part": "FX1R3CH/B",
       "price": 189900,
       "target_tag": "",
