@@ -552,8 +552,7 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2W4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R571": {
@@ -663,7 +662,6 @@
         "MG3E4CH/A",
         "MG3G4CH/A",
         "MK2M4CH/A",
-        "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
@@ -1526,6 +1524,6 @@
       ]
     }
   },
-  "updated": "2026-12-23 16:52 北京时间",
+  "updated": "2026-12-23 17:12 北京时间",
   "v": 2
 }
