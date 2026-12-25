@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-23 15:30 北京时间",
+  "last_run": "2026-12-25 14:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -92,7 +92,7 @@
     },
     "accessories/FFEN4CH/A": {
       "category": "accessories",
-      "gone": true,
+      "gone": false,
       "part": "FFEN4CH/A",
       "price": 1869900,
       "target_tag": "",
@@ -137,7 +137,7 @@
     },
     "accessories/FFEY4CH/A": {
       "category": "accessories",
-      "gone": true,
+      "gone": false,
       "part": "FFEY4CH/A",
       "price": 1019900,
       "target_tag": "",
@@ -164,7 +164,7 @@
     },
     "accessories/FFF24CH/A": {
       "category": "accessories",
-      "gone": true,
+      "gone": false,
       "part": "FFF24CH/A",
       "price": 1229900,
       "target_tag": "",
@@ -884,7 +884,7 @@
     },
     "ipad/FK7M3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FK7M3CH/A",
       "price": 359900,
       "target_tag": "",
@@ -911,7 +911,7 @@
     },
     "ipad/FK7V3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FK7V3CH/A",
       "price": 429900,
       "target_tag": "",
@@ -1352,7 +1352,7 @@
     },
     "ipad/FUWG3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FUWG3CH/A",
       "price": 439900,
       "target_tag": "",
@@ -1541,7 +1541,7 @@
     },
     "ipad/FV7H3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FV7H3CH/A",
       "price": 779900,
       "target_tag": "",
@@ -1559,7 +1559,7 @@
     },
     "ipad/FV7L3CH/A": {
       "category": "ipad",
-      "gone": false,
+      "gone": true,
       "part": "FV7L3CH/A",
       "price": 779900,
       "target_tag": "",
@@ -2225,7 +2225,7 @@
     },
     "mac/FC6T4CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FC6T4CH/A",
       "price": 649900,
       "target_tag": "",
@@ -3026,7 +3026,7 @@
     },
     "mac/FWUU3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "FWUU3CH/A",
       "price": 1119900,
       "target_tag": "",
@@ -3746,7 +3746,7 @@
     },
     "mac/G1JX3CH/A": {
       "category": "mac",
-      "gone": false,
+      "gone": true,
       "part": "G1JX3CH/A",
       "price": 1379900,
       "target_tag": "",
