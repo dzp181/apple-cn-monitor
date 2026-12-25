@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-25 15:30 北京时间",
+  "last_run": "2026-12-25 16:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -110,7 +110,7 @@
     },
     "accessories/FFEQ4CH/A": {
       "category": "accessories",
-      "gone": true,
+      "gone": false,
       "part": "FFEQ4CH/A",
       "price": 2079900,
       "target_tag": "",
@@ -164,7 +164,7 @@
     },
     "accessories/FFF24CH/A": {
       "category": "accessories",
-      "gone": true,
+      "gone": false,
       "part": "FFF24CH/A",
       "price": 1229900,
       "target_tag": "",
@@ -2639,7 +2639,7 @@
     },
     "mac/FFF24CH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "FFF24CH/A",
       "price": 1229900,
       "target_tag": "",
