@@ -594,9 +594,7 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2V4CH/A",
-        "MK2W4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R572": {
@@ -873,7 +871,6 @@
       },
       "parts": [
         "MG334CH/A",
-        "MG344CH/A",
         "MG364CH/A",
         "MG3E4CH/A",
         "MK2M4CH/A",
@@ -1578,6 +1575,6 @@
       ]
     }
   },
-  "updated": "2026-12-26 15:12 北京时间",
+  "updated": "2026-12-26 15:32 北京时间",
   "v": 2
 }
