@@ -28,7 +28,6 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -514,7 +513,6 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
-        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -1564,7 +1562,6 @@
         "MK2W4CH/A": 1798257133
       },
       "parts": [
-        "MG314CH/A",
         "MG334CH/A",
         "MG364CH/A",
         "MG374CH/A",
@@ -1581,6 +1578,6 @@
       ]
     }
   },
-  "updated": "2026-12-26 14:52 北京时间",
+  "updated": "2026-12-26 15:12 北京时间",
   "v": 2
 }
