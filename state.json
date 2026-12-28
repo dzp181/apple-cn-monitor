@@ -1,6 +1,6 @@
 {
   "cooldown_until": 0,
-  "last_run": "2026-12-28 17:30 北京时间",
+  "last_run": "2026-12-28 18:30 北京时间",
   "pickup": {
     "MG314CH/A": {
       "last_notified": 0,
@@ -4322,7 +4322,7 @@
     },
     "mac/G1MHFCH/A": {
       "category": "mac",
-      "gone": true,
+      "gone": false,
       "part": "G1MHFCH/A",
       "price": 2179900,
       "target_tag": "",
@@ -4355,6 +4355,15 @@
       "target_tag": "",
       "title": "翻新 14 英寸 MacBook Pro Apple M5 Pro 芯片 (配备 18 核中央处理器和 20 核图形处理器) - 银色",
       "url": "https://www.apple.com.cn/shop/product/g1mj6ch/a"
+    },
+    "mac/G1MK5CH/A": {
+      "category": "mac",
+      "gone": false,
+      "part": "G1MK5CH/A",
+      "price": 4639900,
+      "target_tag": "",
+      "title": "翻新 14 英寸 MacBook Pro Apple M5 Max 芯片 (配备 18 核中央处理器和 40 核图形处理器) 和纳米纹理显示屏 - 银色",
+      "url": "https://www.apple.com.cn/shop/product/g1mk5ch/a"
     },
     "mac/G1ML0CH/A": {
       "category": "mac",
