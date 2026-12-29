@@ -417,7 +417,7 @@
         "MK2T4CH/A": 1796355128,
         "MK2U4CH/A": 1797043928,
         "MK2V4CH/A": 1798252337,
-        "MK2W4CH/A": 1797993134
+        "MK2W4CH/A": 1798513953
       },
       "parts": [
         "MG334CH/A",
@@ -431,7 +431,8 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A"
+        "MK2U4CH/A",
+        "MK2W4CH/A"
       ]
     },
     "R502": {
@@ -764,7 +765,6 @@
         "MG364CH/A",
         "MG394CH/A",
         "MG3G4CH/A",
-        "MK2M4CH/A",
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
@@ -896,8 +896,7 @@
         "MK2P4CH/A",
         "MK2Q4CH/A",
         "MK2T4CH/A",
-        "MK2U4CH/A",
-        "MK2V4CH/A"
+        "MK2U4CH/A"
       ]
     },
     "R609": {
@@ -1602,6 +1601,6 @@
       ]
     }
   },
-  "updated": "2026-12-29 10:52 北京时间",
+  "updated": "2026-12-29 11:12 北京时间",
   "v": 2
 }
