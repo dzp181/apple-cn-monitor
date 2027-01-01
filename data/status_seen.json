@@ -59,8 +59,7 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
-        "MK2V4CH/A",
-        "MK2W4CH/A"
+        "MK2V4CH/A"
       ]
     },
     "R388": {
@@ -160,7 +159,6 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
-        "MK2V4CH/A",
         "MK2W4CH/A"
       ]
     },
@@ -570,7 +568,6 @@
       },
       "parts": [
         "MG334CH/A",
-        "MG364CH/A",
         "MG374CH/A",
         "MG3C4CH/A",
         "MG3E4CH/A",
@@ -1612,6 +1609,6 @@
       ]
     }
   },
-  "updated": "2027-01-01 12:12 北京时间",
+  "updated": "2027-01-01 12:32 北京时间",
   "v": 2
 }
