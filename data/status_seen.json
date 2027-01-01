@@ -640,7 +640,6 @@
         "MG364CH/A",
         "MG394CH/A",
         "MG3A4CH/A",
-        "MK2M4CH/A",
         "MK2N4CH/A",
         "MK2P4CH/A",
         "MK2Q4CH/A",
@@ -710,8 +709,7 @@
         "MK2Q4CH/A",
         "MK2T4CH/A",
         "MK2U4CH/A",
-        "MK2V4CH/A",
-        "MK2W4CH/A"
+        "MK2V4CH/A"
       ]
     },
     "R576": {
@@ -1577,6 +1575,6 @@
       ]
     }
   },
-  "updated": "2027-01-01 18:52 北京时间",
+  "updated": "2027-01-01 19:12 北京时间",
   "v": 2
 }
